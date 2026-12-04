@@ -33,23 +33,14 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-function Cta({
-  label,
-  msg,
-  big,
-  whatsapp,
-}: {
-  label?: string;
-  msg?: string | undefined;
-  big?: boolean;
-  whatsapp?: boolean;
-}) {
+function Cta({ label, msg, big }: { label?: string; msg?: string | undefined; big?: boolean }) {
   label ??= "Agendar uma consulta";
-  const href = whatsapp ? (msg ? wa(msg) : WA_DEFAULT) : "#oferta";
+  const href = msg ? wa(msg) : WA_DEFAULT;
   return (
     <a
       href={href}
-      {...(whatsapp ? { target: "_blank", rel: "noreferrer" } : {})}
+      target="_blank"
+      rel="noreferrer"
       className={`pulse-cta inline-flex flex-wrap items-center justify-center gap-x-2 rounded-full bg-whatsapp font-semibold text-primary-foreground transition hover:brightness-110 ${big ? "w-full px-8 py-4 text-lg sm:w-auto" : "px-6 py-3"}`}
     >
       {label}
@@ -322,7 +313,7 @@ function Index() {
           <p className="mt-5 text-lg">Atendimento presencial em São José do Rio Preto – SP</p>
 
           <div className="mt-8">
-            <Cta big whatsapp msg="Olá, Dr. Mauro! Quero agendar uma consulta inicial." />
+            <Cta big msg="Olá, Dr. Mauro! Quero agendar uma consulta inicial." />
           </div>
         </div>
       </Section>
