@@ -91,8 +91,8 @@ const FAQ = [
     "Não. Além disso, a aplicação é rápida e bem tolerada. O Dr. Mauro explica cada etapa antes de começar.",
   ],
   [
-    "Quanto custa cada sessão?",
-    "A consulta inicial com a primeira aplicação sai por R$ 570. Para os valores das sessões seguintes, chame no WhatsApp.",
+    "Quanto custa o tratamento?",
+    "O tratamento sai por R$ 350. Para mais detalhes, chame no WhatsApp.",
   ],
   [
     "Quantas sessões eu tenho que fazer?",
@@ -303,12 +303,12 @@ function Index() {
       <Section id="oferta" className="bg-white">
         <div className="mx-auto max-w-2xl rounded-3xl border-2 border-primary p-6 text-center sm:p-8 md:p-12">
           <h2 className="mt-3 text-3xl font-semibold md:text-4xl">
-            Consulta inicial + primeira aplicação
+            Tratamento
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
             De <span className="line-through">R$ 850</span> por apenas
           </p>
-          <p className="mt-1 text-6xl font-bold text-primary md:text-7xl">R$ 570</p>
+          <p className="mt-1 text-6xl font-bold text-primary md:text-7xl">R$ 350</p>
           <p className="mt-5 text-lg">Agende agora e garanta seu tratamento!</p>
           <p className="mt-5 text-lg">Atendimento presencial em São José do Rio Preto – SP</p>
 
