@@ -6,4 +6,4 @@ Pessoas que convivem com dor persistente encontram alívio real com o cuidado TH
 
 ## Métrica
 
-Pessoas que enviam mensagem ao consultório pelo WhatsApp para agendar uma consulta, por semana
+Pessoas que enviam mensagem ao consultório pelo WhatsApp para agendar o tratamento, por semana

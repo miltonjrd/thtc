@@ -9,7 +9,7 @@ import dorLombar from "@/assets/dor-lombar.webp";
 
 const PHONE = "(17) 99666-4636";
 const wa = (msg: string) => `https://wa.me/5517996664636?text=${encodeURIComponent(msg)}`;
-const WA_DEFAULT = wa("Olá, Dr. Mauro! Vi o site do THTC e quero agendar minha consulta.");
+const WA_DEFAULT = wa("Olá, Dr. Mauro! Vi o site do THTC e quero iniciar meu tratamento.");
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -18,7 +18,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Conheça o THTC, abordagem voltada à fáscia e ao tecido conjuntivo, com o Dr. Mauro Pedrin em São José do Rio Preto – SP. Agende sua consulta.",
+          "Conheça o THTC, abordagem voltada à fáscia e ao tecido conjuntivo, com o Dr. Mauro Pedrin em São José do Rio Preto – SP. Agende seu tratamento.",
       },
       { property: "og:title", content: "THTC com Dr. Mauro Pedrin | São José do Rio Preto" },
       {
@@ -34,7 +34,7 @@ export const Route = createFileRoute("/")({
 });
 
 function Cta({ label, msg, big }: { label?: string; msg?: string | undefined; big?: boolean }) {
-  label ??= "Agendar uma consulta";
+  label ??= "Agendar meu tratamento";
   const href = msg ? wa(msg) : WA_DEFAULT;
   return (
     <a
@@ -96,7 +96,7 @@ const FAQ = [
   ],
   [
     "Quantas sessões eu tenho que fazer?",
-    "Depende de cada caso. Cada pessoa responde de um jeito, e o Dr. Mauro define o plano na consulta.",
+    "Depende de cada caso. Cada pessoa responde de um jeito, e o Dr. Mauro define o plano do tratamento.",
   ],
   [
     "Tenho que pagar pelos cremes?",
@@ -313,7 +313,7 @@ function Index() {
           <p className="mt-5 text-lg">Atendimento presencial em São José do Rio Preto – SP</p>
 
           <div className="mt-8">
-            <Cta big msg="Olá, Dr. Mauro! Quero agendar uma consulta inicial." />
+            <Cta big msg="Olá, Dr. Mauro! Quero iniciar meu tratamento." />
           </div>
         </div>
       </Section>
